@@ -55,3 +55,5 @@ What's coming next ?
 
 * Other database inconsistencies may occure. New scripts should be added in the future.
 * Back-office interface to run checkups
+
+**Official status:** Officially Approved for Exponential 6.
